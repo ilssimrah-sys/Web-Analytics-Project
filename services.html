@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services & Pricing — PulseCraft Digital</title>
+  <meta name="description" content="Explore PulseCraft Digital's transparent pricing for GA4, Google Tag Manager, Technical SEO, and Conversion Optimization.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://yourdomain.com/services.html">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Services & Pricing — PulseCraft Digital">
+  <meta property="og:description" content="Explore PulseCraft Digital's transparent pricing for GA4, Google Tag Manager, Technical SEO, and Conversion Optimization.">
+  <meta property="og:url" content="https://yourdomain.com/services.html">
+
+  <!-- =================================================================
+       STEP 1: GOOGLE TAG MANAGER (HEAD) - Paste your GTM <script> below
+       ================================================================= -->
+  <!-- Google Tag Manager -->
+  <!-- PASTE GTM HEAD CODE HERE -->
+  <!-- End Google Tag Manager -->
+
+  <!-- =================================================================
+       OPTIONAL: DIRECT GA4 TAG (Only if NOT installing GA4 via GTM)
+       ================================================================= -->
+  <!-- PASTE GA4 GTAG.JS CODE HERE -->
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- =================================================================
+       STEP 2: GOOGLE TAG MANAGER (BODY) - Paste your GTM <noscript> below
+       ================================================================= -->
+  <!-- Google Tag Manager (noscript) -->
+  <!-- PASTE GTM BODY NOSCRIPT CODE HERE -->
+  <!-- End Google Tag Manager (noscript) -->
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" id="nav-logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect width="24" height="24" rx="6" fill="url(#logoGrad)"/>
+            <path d="M6 15L10 11L13 14L18 8" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="18" cy="8" r="2" fill="#34D399"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="24" y2="24">
+                <stop stop-color="#4F46E5"/>
+                <stop offset="1" stop-color="#0D9488"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">PulseCraft<span>Digital</span></span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <a href="index.html" id="nav-home">Home</a>
+        <a href="services.html" class="active" id="nav-services">Services &amp; Pricing</a>
+        <a href="about.html" id="nav-about">About Us</a>
+        <a href="blog.html" id="nav-blog">Insights</a>
+        <a href="contact.html" id="nav-contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm" id="nav-cta-audit" data-track="nav_free_audit">Get Free Audit</a>
+        <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Services &amp; Transparent Pricing</span>
+        <h1>Growth Plans Built for Measurable ROI</h1>
+        <p>Choose a focused analytics implementation or a full-funnel SEO &amp; conversion partnership. Toggle billing to compare monthly and annual rates.</p>
+
+        <div class="billing-toggle" role="group" aria-label="Billing Cycle Toggle">
+          <button type="button" class="toggle-btn active" id="billing-monthly" data-billing="monthly">Monthly</button>
+          <button type="button" class="toggle-btn" id="billing-annual" data-billing="annual">Annual <span class="save-tag">Save 20%</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Cards -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-3">
+          <article class="card pricing-card">
+            <h3>Starter Analytics</h3>
+            <p>Ideal for startups launching their first GA4, GTM, and Search Console foundation.</p>
+            <div class="price-amount"><span data-monthly="$790" data-annual="$630" style="font-size:inherit;font-weight:inherit;color:inherit;">$790</span> <span>/ month</span></div>
+            <ul class="feature-list">
+              <li>Complete GA4 + GTM Container Setup</li>
+              <li>Google Search Console &amp; Sitemap Config</li>
+              <li>Up to 8 Custom Conversion Events</li>
+              <li>Monthly Looker Studio Executive Report</li>
+            </ul>
+            <a href="contact.html?plan=Starter" class="btn btn-secondary" id="plan-starter" data-plan="Starter">Choose Starter</a>
+          </article>
+
+          <article class="card pricing-card featured">
+            <span class="popular-badge">Most Popular</span>
+            <h3>Growth Engine</h3>
+            <p>Our flagship SEO, content, and conversion rate optimization retainer for scaling teams.</p>
+            <div class="price-amount"><span data-monthly="$1,850" data-annual="$1,480" style="font-size:inherit;font-weight:inherit;color:inherit;">$1,850</span> <span>/ month</span></div>
+            <ul class="feature-list">
+              <li>Everything in Starter Analytics</li>
+              <li>Technical SEO &amp; Schema Optimization</li>
+              <li>4 High-Intent SEO Articles / Month</li>
+              <li>A/B Landing Page &amp; Form Optimization</li>
+              <li>Bi-Weekly Strategy Calls</li>
+            </ul>
+            <a href="contact.html?plan=Growth" class="btn btn-primary" id="plan-growth" data-plan="Growth">Choose Growth</a>
+          </article>
+
+          <article class="card pricing-card">
+            <h3>Enterprise Scale</h3>
+            <p>Custom attribution, multi-domain tracking, and dedicated senior strategists.</p>
+            <div class="price-amount"><span data-monthly="$3,900" data-annual="$3,120" style="font-size:inherit;font-weight:inherit;color:inherit;">$3,900</span> <span>/ month</span></div>
+            <ul class="feature-list">
+              <li>Server-Side GTM &amp; BigQuery Export</li>
+              <li>Multi-Domain &amp; Ecommerce Funnel Tracking</li>
+              <li>Dedicated Technical SEO Engineer</li>
+              <li>Priority Slack Channel &amp; Weekly Sprints</li>
+            </ul>
+            <a href="contact.html?plan=Enterprise" class="btn btn-secondary" id="plan-enterprise" data-plan="Enterprise">Talk to Sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deep-Dive Service Sections -->
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-header left">
+          <span class="eyebrow eyebrow-accent">Core Capabilities</span>
+          <h2>What Goes Into Every Campaign</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="card" id="seo">
+            <h3>1. Technical SEO &amp; Search Console Health</h3>
+            <p>We resolve crawl bottlenecks, canonical conflicts, broken redirects, and slow Core Web Vitals so search engines index your highest-converting pages cleanly.</p>
+          </div>
+          <div class="card" id="analytics">
+            <h3>2. GA4 &amp; Google Tag Manager Engineering</h3>
+            <p>Structured DataLayer schemas, clean event naming conventions, cross-domain tracking, and zero duplicate page views—verified thoroughly in DebugView.</p>
+          </div>
+          <div class="card" id="cro">
+            <h3>3. Conversion Rate Optimization (CRO)</h3>
+            <p>By combining funnel drop-off data with qualitative user insights, we redesign forms, headlines, and CTAs to lift lead volume without raising ad spend.</p>
+          </div>
+          <div class="card" id="reporting">
+            <h3>4. Executive Dashboards &amp; Attribution</h3>
+            <p>Live dashboards connecting Search Console queries, GA4 key events, and ad channel spend into a single clear view for leadership.</p>
+          </div>
+        </div>
+
+        <div style="margin-top: 40px; text-align: center;">
+          <a href="assets/PulseCraft-Analytics-Guide.pdf" download class="btn btn-accent" id="services-download-brochure" data-track="pdf_download_services">
+            Download Service &amp; Analytics Guide (PDF)
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo footer-logo">
+            <span class="logo-mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect width="24" height="24" rx="6" fill="url(#logoGradFooter)"/>
+                <path d="M6 15L10 11L13 14L18 8" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="18" cy="8" r="2" fill="#34D399"/>
+                <defs>
+                  <linearGradient id="logoGradFooter" x1="0" y1="0" x2="24" y2="24">
+                    <stop stop-color="#6366F1"/>
+                    <stop offset="1" stop-color="#14B8A6"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="logo-text">PulseCraft<span>Digital</span></span>
+          </a>
+          <p class="footer-desc">
+            Data-driven SEO, analytics, and performance marketing studio helping ambitious brands turn traffic into measurable revenue.
+          </p>
+          <div class="footer-contact-links">
+            <a href="mailto:hello@pulsecraft.demo" id="footer-email-link" data-track="email_click">hello@pulsecraft.demo</a>
+            <a href="tel:+15550192834" id="footer-phone-link" data-track="phone_click">+1 (555) 019-2834</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services &amp; Pricing</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blog.html">Insights &amp; Blog</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources (Outbound Demo)</h4>
+          <ul>
+            <li><a href="assets/PulseCraft-Analytics-Guide.pdf" download id="footer-pdf-download" data-track="pdf_download">Analytics Checklist (PDF)</a></li>
+            <li><a href="https://analytics.google.com/" target="_blank" rel="noopener noreferrer" id="outbound-ga4">Google Analytics 4</a></li>
+            <li><a href="https://tagmanager.google.com/" target="_blank" rel="noopener noreferrer" id="outbound-gtm">Google Tag Manager</a></li>
+            <li><a href="https://search.google.com/search-console/about" target="_blank" rel="noopener noreferrer" id="outbound-gsc">Google Search Console</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-newsletter">
+          <h4>Weekly Growth Dispatch</h4>
+          <p>Actionable SEO &amp; analytics tips every Tuesday. No fluff.</p>
+          <form id="newsletter-form" class="newsletter-form" name="newsletter_signup">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input type="email" id="newsletter-email" name="email" placeholder="you@company.com" required>
+            <button type="submit" id="newsletter-submit-btn" class="btn btn-primary">Subscribe</button>
+          </form>
+          <p id="newsletter-success" class="form-feedback success" hidden>
+            Thanks for subscribing! Check your inbox for our welcome checklist.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 PulseCraft Digital. Demo website designed for Web Analytics training.</p>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" id="social-linkedin" aria-label="LinkedIn">LinkedIn</a>
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer" id="social-x" aria-label="X">X / Twitter</a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" id="social-youtube" aria-label="YouTube">YouTube</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

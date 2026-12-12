@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /thank-you.html
+
+# Replace https://yourdomain.com with your deployed Netlify / GitHub Pages / Vercel URL
+Sitemap: https://yourdomain.com/sitemap.xml

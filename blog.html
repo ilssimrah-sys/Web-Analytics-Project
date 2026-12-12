@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insights & Analytics Guides — PulseCraft Digital</title>
+  <meta name="description" content="Read in-depth playbooks on Google Analytics 4, Google Tag Manager triggers, scroll tracking, and Google Search Console.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://yourdomain.com/blog.html">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Insights & Analytics Guides — PulseCraft Digital">
+  <meta property="og:description" content="Read in-depth playbooks on Google Analytics 4, Google Tag Manager triggers, scroll tracking, and Google Search Console.">
+  <meta property="og:url" content="https://yourdomain.com/blog.html">
+
+  <!-- =================================================================
+       STEP 1: GOOGLE TAG MANAGER (HEAD) - Paste your GTM <script> below
+       ================================================================= -->
+  <!-- Google Tag Manager -->
+  <!-- PASTE GTM HEAD CODE HERE -->
+  <!-- End Google Tag Manager -->
+
+  <!-- =================================================================
+       OPTIONAL: DIRECT GA4 TAG (Only if NOT installing GA4 via GTM)
+       ================================================================= -->
+  <!-- PASTE GA4 GTAG.JS CODE HERE -->
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- =================================================================
+       STEP 2: GOOGLE TAG MANAGER (BODY) - Paste your GTM <noscript> below
+       ================================================================= -->
+  <!-- Google Tag Manager (noscript) -->
+  <!-- PASTE GTM BODY NOSCRIPT CODE HERE -->
+  <!-- End Google Tag Manager (noscript) -->
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" id="nav-logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect width="24" height="24" rx="6" fill="url(#logoGrad)"/>
+            <path d="M6 15L10 11L13 14L18 8" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="18" cy="8" r="2" fill="#34D399"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="24" y2="24">
+                <stop stop-color="#4F46E5"/>
+                <stop offset="1" stop-color="#0D9488"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">PulseCraft<span>Digital</span></span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <a href="index.html" id="nav-home">Home</a>
+        <a href="services.html" id="nav-services">Services &amp; Pricing</a>
+        <a href="about.html" id="nav-about">About Us</a>
+        <a href="blog.html" class="active" id="nav-blog">Insights</a>
+        <a href="contact.html" id="nav-contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn btn-primary btn-sm" id="nav-cta-audit" data-track="nav_free_audit">Get Free Audit</a>
+        <button class="mobile-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Insights &amp; Guides</span>
+        <h1>Web Analytics, SEO &amp; Measurement Playbooks</h1>
+        <p>Practical deep-dives written for marketers and analysts. Scroll through the featured guide below to explore our full measurement framework.</p>
+      </div>
+    </section>
+
+    <!-- Filterable Article Cards -->
+    <section class="section section-soft" style="padding-bottom: 56px;">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter Articles">
+          <button type="button" class="filter-btn active" data-filter="all" id="filter-all">All Topics</button>
+          <button type="button" class="filter-btn" data-filter="analytics" id="filter-analytics">GA4 &amp; GTM</button>
+          <button type="button" class="filter-btn" data-filter="seo" id="filter-seo">SEO &amp; GSC</button>
+          <button type="button" class="filter-btn" data-filter="cro" id="filter-cro">Conversion</button>
+        </div>
+
+        <div class="grid-3">
+          <article class="card blog-card" data-category="analytics">
+            <div class="article-meta"><span class="tag">GA4 &amp; GTM</span><span>6 min read</span></div>
+            <h3>Event-Based Tracking in GA4 Explained</h3>
+            <p>Why Google Analytics 4 replaced session-based hits with flexible events and parameters—and how to plan your tracking sheet.</p>
+            <a href="#featured-guide" class="card-link">Read Featured Guide ↓</a>
+          </article>
+
+          <article class="card blog-card" data-category="seo">
+            <div class="article-meta"><span class="tag">SEO &amp; GSC</span><span>5 min read</span></div>
+            <h3>Mastering Google Search Console Indexing</h3>
+            <p>How to read Page Indexing reports, fix canonical warnings, and verify XML sitemaps for faster search discovery.</p>
+            <a href="#gsc-section" class="card-link">Jump to GSC Section ↓</a>
+          </article>
+
+          <article class="card blog-card" data-category="cro">
+            <div class="article-meta"><span class="tag">Conversion</span><span>4 min read</span></div>
+            <h3>Why Thank-You Pages Still Win for Lead Tracking</h3>
+            <p>Comparing Form Submission triggers, Element Visibility triggers, and dedicated thank-you URLs for rock-solid conversion accuracy.</p>
+            <a href="#conversion-section" class="card-link">Jump to Conversion Tips ↓</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Long-Form Featured Guide (Specifically tall for testing GTM Scroll Depth 25% / 50% / 75% / 90%) -->
+    <section class="section" id="featured-guide">
+      <div class="container">
+        <article class="longform-article">
+          <div class="article-meta">
+            <span class="tag">Featured Playbook</span>
+            <span>Updated December 2026</span>
+            <span>8 min read</span>
+          </div>
+          <h1 style="font-size: clamp(1.85rem, 3.5vw, 2.5rem); margin-bottom: 18px;">
+            The Complete Starter Playbook: Connecting GA4, Google Tag Manager &amp; Search Console
+          </h1>
+          <p>
+            Modern digital marketing runs on three foundational free Google tools: <strong>Google Analytics 4 (GA4)</strong> to understand user behavior after visitors arrive, <strong>Google Search Console (GSC)</strong> to understand how visitors discover your pages in Google Search, and <strong>Google Tag Manager (GTM)</strong> to deploy and manage all tracking tags cleanly without editing source code every time.
+          </p>
+
+          <h2>1. Why Deploy GA4 Through Google Tag Manager?</h2>
+          <p>
+            While you can paste the GA4 <code>gtag.js</code> snippet directly into your website's HTML, marketing teams strongly prefer deploying GA4 through Google Tag Manager. Once the GTM container snippet is placed in the <code>&lt;head&gt;</code> and <code>&lt;body&gt;</code> of every page, analysts can configure page views, button clicks, scroll depth thresholds, and form submissions from a visual interface.
+          </p>
+          <ul>
+            <li><strong>Version Control &amp; Rollbacks:</strong> Every publish creates a saved snapshot you can revert in seconds.</li>
+            <li><strong>Built-In Preview Mode:</strong> Google Tag Assistant lets you inspect every firing tag and variable in real time before pushing live.</li>
+            <li><strong>Cleaner Codebase:</strong> Developers install GTM once instead of scattering third-party pixels across HTML files.</li>
+          </ul>
+
+          <h2>2. Understanding Enhanced Measurement vs. Custom Events</h2>
+          <p>
+            Out of the box, GA4's Enhanced Measurement automatically captures several high-value interactions: page views, 90% scrolls, outbound link clicks, site search, video engagement, and file downloads (such as PDFs). However, businesses rarely stop at 90% scroll or generic clicks.
+          </p>
+          <p>
+            Using Google Tag Manager, you can capture granular milestones—like 25%, 50%, 75%, and 90% scroll depth on long-form blog posts—to see exactly where readers lose interest. You can also track specific phone link clicks (<code>tel:</code>), email clicks (<code>mailto:</code>), and pricing plan selections.
+          </p>
+
+          <!-- Mid-Article CTA Box (Great for GTM Element Visibility Trigger Demo!) -->
+          <div class="mid-article-cta" id="blog-mid-cta">
+            <span class="eyebrow">Free Analytics Template</span>
+            <h3 style="margin-top: 4px;">Want Our Complete GA4 &amp; GTM Setup Checklist?</h3>
+            <p style="margin-bottom: 16px;">Grab the printable PDF checklist and use it to audit every trigger on your site in under 15 minutes.</p>
+            <a href="assets/PulseCraft-Analytics-Guide.pdf" download class="btn btn-primary" id="blog-mid-download-btn" data-track="pdf_download_blog">Download Checklist PDF</a>
+          </div>
+
+          <h2 id="gsc-section">3. Setting Up Google Search Console for SEO Visibility</h2>
+          <p>
+            Google Analytics tells you what happens <em>on</em> your website, whereas Google Search Console tells you what happens <em>on Google Search</em> before the click. It reveals your search queries (keywords), average ranking positions, impressions, and click-through rates (CTR).
+          </p>
+          <h3>Three Essential Day-One Tasks in Search Console</h3>
+          <ul>
+            <li><strong>Verify Site Ownership:</strong> Use either DNS TXT verification (Domain property) or the HTML Meta Tag pasted into the <code>&lt;head&gt;</code> of your homepage (URL-prefix property).</li>
+            <li><strong>Submit Your XML Sitemap:</strong> Submitting <code>sitemap.xml</code> helps Googlebot discover all key pages (Home, Services, About, Blog, Contact) efficiently.</li>
+            <li><strong>Respect Noindex Rules:</strong> Confirmation pages like <code>thank-you.html</code> should include <code>&lt;meta name="robots" content="noindex, nofollow"&gt;</code> so users never land on your conversion page directly from Google Search and inflate your lead count!</li>
+          </ul>
+
+          <h2 id="conversion-section">4. Tracking Lead Conversions Reliably</h2>
+          <p>
+            Tracking contact form submissions accurately is one of the highest-impact skills in Web Analytics. Depending on how a website's form behaves, analysts typically choose one of three reliable approaches:
+          </p>
+          <ul>
+            <li><strong>Destination Thank-You Page:</strong> Redirect successful form submissions to <code>/thank-you.html</code> and fire a GA4 <code>generate_lead</code> event when <em>Page Path contains thank-you</em>.</li>
+            <li><strong>GTM Form Submission / Custom DataLayer Event:</strong> Listen for the native form submission or a developer-pushed <code>dataLayer.push({ event: 'contact_form_submitted' })</code> event.</li>
+            <li><strong>Element Visibility Trigger:</strong> For AJAX forms that stay on the same URL (like our footer newsletter form), fire a tag when the confirmation banner (<code>#newsletter-success</code>) becomes visible in the viewport.</li>
+          </ul>
+
+          <h2>5. Connecting GA4 and Search Console Together</h2>
+          <p>
+            Once both properties are active and collecting data, link Google Search Console inside GA4 under <strong>Admin → Product Links → Search Console Links</strong>. Publishing the Search Console report collection in GA4 brings organic queries and landing page performance directly into your analytics workspace.
+          </p>
+
+          <div style="margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+            <div>
+              <strong>Ready to test a real lead conversion?</strong>
+              <p style="margin: 0; font-size: 0.92rem;">Head to our Contact page and submit the demo audit form.</p>
+            </div>
+            <a href="contact.html" class="btn btn-primary" id="blog-bottom-cta">Go to Contact Form →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo footer-logo">
+            <span class="logo-mark" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect width="24" height="24" rx="6" fill="url(#logoGradFooter)"/>
+                <path d="M6 15L10 11L13 14L18 8" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="18" cy="8" r="2" fill="#34D399"/>
+                <defs>
+                  <linearGradient id="logoGradFooter" x1="0" y1="0" x2="24" y2="24">
+                    <stop stop-color="#6366F1"/>
+                    <stop offset="1" stop-color="#14B8A6"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="logo-text">PulseCraft<span>Digital</span></span>
+          </a>
+          <p class="footer-desc">
+            Data-driven SEO, analytics, and performance marketing studio helping ambitious brands turn traffic into measurable revenue.
+          </p>
+          <div class="footer-contact-links">
+            <a href="mailto:hello@pulsecraft.demo" id="footer-email-link" data-track="email_click">hello@pulsecraft.demo</a>
+            <a href="tel:+15550192834" id="footer-phone-link" data-track="phone_click">+1 (555) 019-2834</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services &amp; Pricing</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blog.html">Insights &amp; Blog</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources (Outbound Demo)</h4>
+          <ul>
+            <li><a href="assets/PulseCraft-Analytics-Guide.pdf" download id="footer-pdf-download" data-track="pdf_download">Analytics Checklist (PDF)</a></li>
+            <li><a href="https://analytics.google.com/" target="_blank" rel="noopener noreferrer" id="outbound-ga4">Google Analytics 4</a></li>
+            <li><a href="https://tagmanager.google.com/" target="_blank" rel="noopener noreferrer" id="outbound-gtm">Google Tag Manager</a></li>
+            <li><a href="https://search.google.com/search-console/about" target="_blank" rel="noopener noreferrer" id="outbound-gsc">Google Search Console</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-newsletter">
+          <h4>Weekly Growth Dispatch</h4>
+          <p>Actionable SEO &amp; analytics tips every Tuesday. No fluff.</p>
+          <form id="newsletter-form" class="newsletter-form" name="newsletter_signup">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input type="email" id="newsletter-email" name="email" placeholder="you@company.com" required>
+            <button type="submit" id="newsletter-submit-btn" class="btn btn-primary">Subscribe</button>
+          </form>
+          <p id="newsletter-success" class="form-feedback success" hidden>
+            Thanks for subscribing! Check your inbox for our welcome checklist.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 PulseCraft Digital. Demo website designed for Web Analytics training.</p>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" id="social-linkedin" aria-label="LinkedIn">LinkedIn</a>
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer" id="social-x" aria-label="X">X / Twitter</a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" id="social-youtube" aria-label="YouTube">YouTube</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
